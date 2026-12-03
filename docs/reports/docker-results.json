@@ -1,0 +1,38 @@
+[
+  {
+    "prefix": "/",
+    "image": "crewai-base:local",
+    "database": "crewai_base_smoke_root",
+    "container": "crewai-base-smoke-root",
+    "api": true,
+    "worker": true,
+    "crewai_flow": true,
+    "sse_replay": true,
+    "persistent_recreate": true,
+    "independent_worker": true,
+    "interrupted_no_replay": true,
+    "authenticated_download": true,
+    "non_root": true,
+    "static_deep_link": true,
+    "usage_recorded": true,
+    "real_provider": false
+  },
+  {
+    "prefix": "/crewai/",
+    "image": "crewai-base:prefix",
+    "database": "crewai_base_smoke_prefix",
+    "container": "crewai-base-smoke-prefix",
+    "api": true,
+    "worker": true,
+    "crewai_flow": true,
+    "sse_replay": true,
+    "persistent_recreate": true,
+    "independent_worker": true,
+    "interrupted_no_replay": true,
+    "authenticated_download": true,
+    "non_root": true,
+    "static_deep_link": true,
+    "usage_recorded": true,
+    "real_provider": false
+  }
+]

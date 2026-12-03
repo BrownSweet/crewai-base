@@ -1,0 +1,14 @@
+[
+  {
+    "image": "crewai-base:local",
+    "id": "sha256:12dc9f72a9b3318b5f697b01a9cd62ceb26d7526af655a7f960990fea5e5733f",
+    "source_files_verified": 46,
+    "matches_workspace": true
+  },
+  {
+    "image": "crewai-base:prefix",
+    "id": "sha256:61714f4bcd1d988648f846674d89c527a9493b2d0080a3ddbd01e6ee7f057ba0",
+    "source_files_verified": 46,
+    "matches_workspace": true
+  }
+]

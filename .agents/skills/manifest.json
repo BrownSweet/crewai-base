@@ -1,0 +1,20 @@
+{
+  "source": "https://github.com/crewAIInc/skills",
+  "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+  "crewai": "1.15.30",
+  "upstream_verified_versions": [
+    "1.15.22",
+    "1.15.23"
+  ],
+  "scaffold_command": "uv tool run --from crewai==1.15.30 crewai create flow crewai_base --skip-provider",
+  "selected": [
+    "getting-started",
+    "design-agent",
+    "design-task",
+    "ask-docs",
+    "check-crewai-api",
+    "build-flow",
+    "connect-tools-and-mcp",
+    "test-crewai-project"
+  ]
+}
